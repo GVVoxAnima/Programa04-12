@@ -300,8 +300,9 @@ footer { background: #061f38; color: #d4e5ed; padding: 28px 0; }
 .solo-mark { font-size: 1.05rem; letter-spacing: .02em; }
 .movements span { font-size: 1.1rem; }
 .voice-card p { font-size: 1.2rem; line-height: 1.65; }
-.credits li { font-size: 1.15rem; }
-.credits li span { font-size: 1.05rem; }
+.credits li { font-size: 1.2rem; }
+.credits li span { font-size: 1.2rem; }
+.credits li b { font-size: 1.15rem; }
 .thanks-copy > p { font-size: 1.2rem; line-height: 1.7; }
 .venue { font-size: 1.1rem; }
 .work-list h4 small { font-size: 1.1rem; }
